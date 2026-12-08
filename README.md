@@ -1,6 +1,6 @@
 # Hi, I'm Summit Singh Thakur
 
-I build cloud infrastructure and developer tools at Oracle, with a focus on making releases easier to review and verify. I'm pursuing an M.S. in Artificial Intelligence at UT Austin and previously co-founded TruckBux, where I led engineering as CTO.
+I'm an AI & Infra Engineer at Oracle. I build cloud infrastructure and developer tools, with a focus on making releases easier to review and verify. I'm pursuing an M.S. in Artificial Intelligence at UT Austin and previously co-founded TruckBux, where I led engineering as CTO.
 
 ## Selected projects
 
