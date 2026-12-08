@@ -4,8 +4,8 @@ I'm an AI & Infra Engineer at Oracle. I build cloud infrastructure and developer
 
 ## Selected projects
 
-- [AI Instagram Organizer](https://github.com/summitsingh/ai-instagram-organizer) deduplicates, scores, and captions photos with local Ollama or cloud Gemini inference. 75+ GitHub stars.
-- [LaunchCrew](https://github.com/summitsingh/launchcrew) checks copy against confirmed facts, requires exact-draft approval, and records publishing receipts. The demo published two approved Instagram posts. [Watch the demo](https://www.youtube.com/watch?v=h29VpjarvQs) | [View on Devpost](https://devpost.com/software/launchcrew-uatbx7).
+- [AI Instagram Organizer](https://github.com/summitsingh/ai-instagram-organizer) uses local or cloud models to organize photos and generate captions.
+- [LaunchCrew](https://github.com/summitsingh/launchcrew) checks AI-generated launch copy against confirmed facts, requires approval of the exact version, and records publishing receipts. [Watch the demo](https://www.youtube.com/watch?v=h29VpjarvQs) | [View on Devpost](https://devpost.com/software/launchcrew-uatbx7).
 - [AI Video Factory](https://github.com/summitsingh/ai-video-factory) automates the production steps for long-form video, from script and narration to rendering and captions.
 
 I'm also building [Koru Shield](https://korushield.com/), an encrypted DNS service for households.
